@@ -1,7 +1,7 @@
 package com.paraizo.gerenciado_financeiro.controllers;
 
 
-import com.paraizo.gerenciado_financeiro.domain.User;
+import com.paraizo.gerenciado_financeiro.domain.user.User;
 import com.paraizo.gerenciado_financeiro.services.UsersService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
