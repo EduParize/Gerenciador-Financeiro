@@ -40,6 +40,13 @@
 			<scope>runtime</scope>
 		</dependency>
 
+		<!-- PostgreSQL (usado no Docker; H2 continua como padrao local/testes) -->
+		<dependency>
+			<groupId>org.postgresql</groupId>
+			<artifactId>postgresql</artifactId>
+			<scope>runtime</scope>
+		</dependency>
+
 		<!-- DevTools -->
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
