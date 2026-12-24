@@ -27,6 +27,12 @@
 			<artifactId>spring-boot-starter-web</artifactId>
 		</dependency>
 
+		<!-- Bean Validation (@NotBlank, @Positive... nos DTOs) -->
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-validation</artifactId>
+		</dependency>
+
 		<!-- JPA (O que vai permitir você usar o @Id, @Entity, etc) -->
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
