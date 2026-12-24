@@ -49,6 +49,8 @@ services:
       dockerfile: Dockerfile
       target: development
     container_name: gerenciado-financeiro-frontend
+    # instala dependencias novas no volume de node_modules antes de subir o Vite
+    command: sh -c "npm install && npm run dev"
     restart: unless-stopped
     environment:
       NODE_ENV: development
